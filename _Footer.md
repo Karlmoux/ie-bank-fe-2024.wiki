@@ -105,56 +105,80 @@ _``Azure Database for PostgreSQL.``_
 ## **Release Strategy**
 
 **Development Environment:**
-* Code is automatically built and deployed to the development environment upon push to any branch except main.
-* Manual testing and debugging occur in this environment.
 
-UAT Environment:
+* The system is deployed automatically to the development environment when code is pushed to any branch except main.
+* Manual testing and debugging take place in this environment.
+
+**UAT Environment:**
+
 * Code is deployed to the UAT environment upon a pull request to the main branch.
-* User acceptance tests are conducted in this environment to verify the system against business requirements.
+* User acceptance tests are conducted to ensure the functionality meets the specified requirements.
+
+**Deployment Process:**
+
+* Frontend: Vue.js app is built and deployed via GitHub Actions. Separate builds are configured for the development and UAT environments.
+* Backend: Python Flask app is built and deployed using GitHub Actions with automated tests to ensure code quality.
 
 ## **Functional Requirements**
 
-* 1. The system shall allow users to create a bank account.
-* 1. The system shall support secure login using multi-factor authentication.
-* 1. The system shall allow users to view their account balance.
-* 1. The system shall support bank transfers between accounts.
-* 1. The system shall allow users to make payments to third-party accounts.
-* 1. The system shall generate account statements for users.
-* 1. The system shall notify users of transaction confirmations via email.
-* 1. The system shall allow users to update personal details.
-* 1. The system shall restrict access based on user roles (admin, customer).
-* 1. The system shall log all transactions in a secure database. (Additional requirements will follow a similar structure up to 20.)
 
-## **Non-Functional Requirements**
+1. The system shall allow users to create a bank account.
+1. The system shall support secure login using multi-factor authentication.
+1. The system shall allow users to view their account balance.
+1. The system shall support bank transfers between accounts.
+1. The system shall allow users to make payments to third-party accounts.
+1. The system shall generate account statements for users.
+1. The system shall notify users of transaction confirmations via email.
+1. The system shall allow users to update personal details.
+1. The system shall restrict access based on user roles (admin, customer).
+1. The system shall log all transactions in a secure database.
+1. The system shall allow administrators to manage user accounts.
+1. The system shall allow administrators to view all transactions.
+1. The system shall support multi-currency transactions.
+1. The system shall generate daily and monthly reports for administrators.
+1. The system shall allow users to set spending limits.
+1. The system shall allow users to reset their passwords securely.
+1. The system shall support API integrations for external services.
+1. The system shall allow users to download their account statements.
+1. The system shall validate all user inputs and notify users of errors.
+1. The system shall allow users to enable or disable notifications.
+
+## **Non-functional Requirements**
 
 **Security**
 
-* The system must use SSL/TLS for all communications.
-* User passwords must be encrypted and stored securely.
-* API endpoints must validate and authenticate all requests.
-* The database must be secured with role-based access controls.
-* Regular security audits must be performed on both frontend and backend components.
+1. The system must use SSL/TLS for all communications.
+1. User passwords must be encrypted and stored securely.
+1. API endpoints must validate and authenticate all requests.
+1. The database must be secured with role-based access controls.
+1. Regular security audits must be performed on both frontend and backend components.
 
 **Availability and Reliability**
 
-* The system must maintain 99.9% uptime in production.
-* Maintenance windows should be scheduled during non-peak hours.
-* The system must be able to handle at least 500 concurrent users without degradation.
-* Failover mechanisms must be implemented for all critical services.
-* The frontend and backend must be monitored for performance issues.
+1. The system must maintain 99.9% uptime in production.
+1. Maintenance windows should be scheduled during non-peak hours.
+1. The system must be able to handle at least 500 concurrent users without degradation.
+1. Failover mechanisms must be implemented for all critical services.
+1. The frontend and backend must be monitored for performance issues.
 
-## **Recoverability**
+**Recoverability**
 
-(Include details about disaster recovery plans, backup schedules, etc.)
+1. Regular backups of the database must be taken.
+1. Disaster recovery plans must be implemented to restore the system after major failures.
+1. In the event of a failure, the system must be restored within 4 hours.
+1. No more than 5 minutes of data should be lost in the event of a system crash.
+1. Regular testing of backup and recovery processes must be conducted.
 
-Business Continuity
+**Business Continuity**
 
-(Include details about how essential functions are maintained during disasters or failures.)
+1. The system must be accessible remotely by authorized personnel during a crisis.
+1. Critical functions such as transaction processing must remain operational during outages.
+1. Manual processing procedures must be established to handle transactions during downtime.
+1. Regular business continuity drills must be performed.
+1. A communication plan must be in place to notify users in case of service interruptions.
 
-Cost Management
+**Cost Management**
 
-(Describe cost optimization strategies for Azure services.)
-
-System Maintenance and Support
-
-(Outline support strategies, monitoring tools such as Azure Monitor, and how system issues are reported and handled.)
+1. The system must optimize the use of Azure resources to minimize cost.
+1. The development and UAT environments should be scaled down during off-peak hours.
+1. The team must regularly monitor Azure costs and
