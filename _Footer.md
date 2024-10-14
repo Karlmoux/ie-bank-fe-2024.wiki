@@ -192,7 +192,7 @@ _``Azure Database for PostgreSQL.``_
 ## **Functional Requirements**
 
 
-**[FR-001] Create Bank Account**
+**Create Bank Account**
 
 * Description: The system shall allow users to create a bank account by providing their personal details.
 * Input: User data (name, address, date of birth, etc.) via manual entry.
@@ -200,7 +200,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: The system will create a new account entry in the database, assign a unique account number, and send a confirmation email.
 * Output: Confirmation message with account details.
 
-**[FR-002] Secure Login with Multi-factor Authentication**
+**Secure Login with Multi-factor Authentication**
 
 * Description: The system shall support secure login using multi-factor authentication (MFA).
 * Input: Username, password, and a second factor (e.g., one-time passcode via SMS or email).
@@ -208,7 +208,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Validates credentials against the database and generates a session token for the user.
 * Output: Successful login message or error message for failed login attempts.
 
-**[FR-003] View Account Balance**
+**View Account Balance**
 
 * Description: The system shall allow users to view their current account balance.
 * Input: User selects account to view from the dashboard.
@@ -216,7 +216,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Retrieve the current balance from the database.
 * Output: Display account balance on the user dashboard.
 
-**[FR-004] Transfer Between Accounts**
+**Transfer Between Accounts**
 
 * Description: The system shall support bank transfers between user-owned accounts.
 * Input: Source account, destination account, and transfer amount.
@@ -224,7 +224,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Debit the source account, credit the destination account, and update transaction records.
 * Output: Confirmation message and updated account balances.
 
-**[FR-005] Payment to Third-party Accounts**
+**Payment to Third-party Accounts**
 
 * Description: The system shall allow users to make payments to third-party accounts.
 * Input: Third-party account details (account number, name, bank code) and payment amount.
@@ -232,7 +232,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Process the payment and log the transaction in the database.
 * Output: Payment confirmation and receipt.
 
-**[FR-006] Generate Account Statements**
+**Generate Account Statements**
 
 * Description: The system shall generate account statements for users, covering specified periods.
 * Input: User selects date range for the statement.
@@ -240,7 +240,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Retrieve transaction data from the database for the selected period and format it.
 * Output: PDF or downloadable statement.
 
-**[FR-007] Transaction Confirmation via Email**
+**Transaction Confirmation via Email**
 
 * Description: The system shall notify users of transaction confirmations via email.
 * Input: Completed transaction triggers an email notification.
@@ -248,7 +248,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Send transaction details via email to the user.
 * Output: Email confirmation of the transaction.
 
-**[FR-008] Update Personal Details**
+**Update Personal Details**
 
 * Description: The system shall allow users to update their personal details.
 * Input: User-provided personal information (address, phone number, etc.).
@@ -256,7 +256,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Update the user’s profile in the database.
 * Output: Confirmation message for successful update.
 
-**[FR-009] Role-based Access Control**
+**Role-based Access Control**
 
 * Description: The system shall restrict access to certain features based on user roles (admin, customer).
 * Input: User login triggers role-based access control.
@@ -264,7 +264,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Grant or deny access to certain areas of the system based on role.
 * Output: Appropriate access to features based on user role.
 
-**[FR-010] Transaction Logging**
+**Transaction Logging**
 
 * Description: The system shall log all transactions in a secure database.
 * Input: Every transaction triggers logging.
@@ -272,7 +272,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Log transaction details (amount, date, source, destination) in the database.
 * Output: Logged data for auditing purposes.
 
-**[FR-011] Admin User Account Management**
+**Admin User Account Management**
 
 * Description: The system shall allow administrators to manage user accounts (create, update, suspend).
 * Input: Admin provides user account details or actions (e.g., suspend account).
@@ -280,7 +280,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Perform the requested action on the user’s account.
 * Output: Confirmation of the performed action.
 
-**[FR-012] Admin Transaction Viewing**
+**Admin Transaction Viewing**
 
 * Description: The system shall allow administrators to view all transactions across all accounts.
 * Input: Admin selects a user or account to view.
@@ -288,7 +288,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Retrieve and display transaction data.
 * Output: Detailed transaction history for the selected user/account.
 
-**[FR-013] Multi-currency Transactions**
+**Multi-currency Transactions**
 
 * Description: The system shall support transactions in multiple currencies.
 * Input: User selects currency type and enters transaction amount.
@@ -296,7 +296,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Perform currency conversion and execute the transaction.
 * Output: Confirmation message and transaction details with converted amounts.
 
-**[FR-014] Daily and Monthly Reports for Admins**
+**Daily and Monthly Reports for Admins**
 
 * Description: The system shall generate daily and monthly transaction reports for administrators.
 * Input: Admin selects report type (daily or monthly).
@@ -304,7 +304,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Aggregate transaction data and format it into a report.
 * Output: Downloadable report (PDF, CSV).
 
-**[FR-015] Spending Limits**
+**Spending Limits**
 
 * Description: The system shall allow users to set spending limits on their accounts.
 * Input: User specifies the spending limit and timeframe (daily, monthly).
@@ -312,7 +312,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Apply the limit to transactions and prevent exceeding it.
 * Output: Confirmation message when the limit is set or exceeded.
 
-**[FR-016] Password Reset**
+**Password Reset**
 
 * Description: The system shall allow users to securely reset their passwords.
 * Input: User enters email and receives a password reset link.
@@ -320,7 +320,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Send a password reset link and allow the user to change their password.
 * Output: Confirmation of password reset.
 
-**[FR-017] API Integration with External Services**
+**API Integration with External Services**
 
 * Description: The system shall support API integrations for third-party services (e.g., payment gateways).
 * Input: API request from an external service.
@@ -328,7 +328,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Handle the API request, interact with the database, and return the appropriate response.
 * Output: API response (success or error).
 
-**[FR-018] Account Statement Downloads**
+**Account Statement Downloads**
 
 * Description: The system shall allow users to download their account statements as PDF files.
 * Input: User selects the date range for the statement.
@@ -336,7 +336,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Generate the statement in PDF format.
 * Output: Downloadable PDF file.
 
-**[FR-019] Input Validation and Error Notification**
+**Input Validation and Error Notification**
 
 * Description: The system shall validate all user inputs and notify users of any errors.
 * Input: User-provided data (e.g., form submissions).
@@ -344,7 +344,7 @@ _``Azure Database for PostgreSQL.``_
 * Processing: Display appropriate error messages and prevent submission until inputs are corrected.
 * Output: Real-time error messages or success confirmation.
 
-**[FR-020] Notification Preferences**
+**Notification Preferences**
 
 * Description: The system shall allow users to enable or disable notifications (email/SMS).
 * Input: User selects notification preferences from the settings page.
