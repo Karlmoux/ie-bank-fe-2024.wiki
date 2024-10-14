@@ -440,10 +440,12 @@ The RTM can map each of the above functional requirements to corresponding busin
 
 ## **Entity Relationship Diagram**
 
-<img width="698" alt="Screenshot 2024-10-14 at 13 06 00" src="https://github.com/user-attachments/assets/7452d9f4-2872-4653-9f9c-d268ddf658a7">
+<img width="328" alt="Screenshot 2024-10-14 at 17 07 19" src="https://github.com/user-attachments/assets/d639291c-6b0a-4e02-a67b-b70ada85d9a5">
 
 ## **Data Flow Diagram**
-<img width="692" alt="Screenshot 2024-10-14 at 13 06 24" src="https://github.com/user-attachments/assets/c82eb96f-d30e-4eb4-8066-a3c3faebf975">
+
+<img width="1146" alt="Screenshot 2024-10-14 at 17 19 54" src="https://github.com/user-attachments/assets/239dfc9c-0514-486b-9733-9d603acd4593">
+
 
 ### Software Quality Assurance (SQA) Requirements
 
