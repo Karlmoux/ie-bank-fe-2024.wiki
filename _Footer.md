@@ -1,4 +1,4 @@
-### **Introduction**
+## **Introduction**
 
 IE Bank is a web-based banking solution designed to address the growing need for secure, scalable, and efficient digital banking services. It allows users to create and manage their personal and business bank accounts, providing a range of critical banking functions such as account creation, balance inquiries, and secure transactions like transfers and payments. The development of IE Bank responds to the increasing demand for flexible, cross-platform banking solutions that can easily adapt to user and institutional needs.
 
@@ -51,7 +51,7 @@ IE Bank was conceived as a web-based platform to offer flexibility, scalability,
 
 
 
-### **General System Description**
+##**General System Description**
 
 ## **System Context**
 
